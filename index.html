@@ -10,7 +10,7 @@
     <!-- Header -->
     <section class="header-section">
       <header class="header">
-        <h1>Chikamso Chibuikem</h1>
+        <h2>Chikamso Chibuikem</h2>
         <nav class="nav">
           <ul>
             <li><a href="#">WORK</a></li>
@@ -24,12 +24,12 @@
     </section>
 
     <!-- Hero -->
-    <section>
+    <section class="body hero">
       <main>
         <strong>Backend & platform engineer — Lagos, remote-first</strong>
         <h1>I build systems that stay up when the traffic doesn’t behave.</h1>
-        <div>
-          <p>
+        <div class="hero-wrap">
+          <p class="hero-description">
             Six years writing services, queues and APIs for fintech and
             logistics teams. I take the unglamorous half of the product —
             payments that must reconcile, jobs that must not run twice,
@@ -38,11 +38,11 @@
             feature.
           </p>
 
-          <div>
+          <div class="hero-sub-section">
             <p><span>Focus</span> Go, Python, Postgres, Kafka</p>
             <p><span>Cloud</span> AWS, Terraform, Kubernetes</p>
             <p><span>Status</span> Open to senior roles</p>
-            <div>
+            <div class="btn">
               <button>Get in touch</button>
               <button>See the work</button>
             </div>
@@ -52,108 +52,110 @@
     </section>
 
     <!-- Selected Work -->
-    <section>
+    <section class="body work">
       <header>
         <h3>Selected Work</h3>
         <p>2021 — 2026</p>
       </header>
       <main>
         <article>
-          <p>2026</p>
-          <div>
+          <p class="year">2026</p>
+          <div class="title">
             <h3>Payout ledger rebuild</h3>
             <i>Lead engineer, team of four</i>
           </div>
-          <p>
+          <p class="description">
             Replaced a nightly batch payout job with an event-sourced ledger.
             Double-entry, idempotent writes, reconciliation that closes itself.
           </p>
-          <p>0 breaks in 14 months</p>
+          <p class="note">0 breaks in 14 months</p>
+        </article>
+
+       <article>
+          <p class="year">2026</p>
+          <div class="title">
+            <h3>Payout ledger rebuild</h3>
+            <i>Lead engineer, team of four</i>
+          </div>
+          <p class="description">
+            Replaced a nightly batch payout job with an event-sourced ledger.
+            Double-entry, idempotent writes, reconciliation that closes itself.
+          </p>
+          <p class="note">0 breaks in 14 months</p>
         </article>
 
         <article>
-          <p>2026</p>
-          <div>
+          <p class="year">2026</p>
+          <div class="title">
             <h3>Payout ledger rebuild</h3>
             <i>Lead engineer, team of four</i>
           </div>
-          <p>
+          <p class="description">
             Replaced a nightly batch payout job with an event-sourced ledger.
             Double-entry, idempotent writes, reconciliation that closes itself.
           </p>
-          <p>0 breaks in 14 months</p>
+          <p class="note">0 breaks in 14 months</p>
         </article>
 
-        <article>
-          <p>2026</p>
-          <div>
+       <article>
+          <p class="year">2026</p>
+          <div class="title">
             <h3>Payout ledger rebuild</h3>
             <i>Lead engineer, team of four</i>
           </div>
-          <p>
+          <p class="description">
             Replaced a nightly batch payout job with an event-sourced ledger.
             Double-entry, idempotent writes, reconciliation that closes itself.
           </p>
-          <p>0 breaks in 14 months</p>
-        </article>
-
-        <article>
-          <p>2026</p>
-          <div>
-            <h3>Payout ledger rebuild</h3>
-            <i>Lead engineer, team of four</i>
-          </div>
-          <p>
-            Replaced a nightly batch payout job with an event-sourced ledger.
-            Double-entry, idempotent writes, reconciliation that closes itself.
-          </p>
-          <p>0 breaks in 14 months</p>
+          <p class="note">0 breaks in 14 months</p>
         </article>
       </main>
     </section>
 
     <!-- About -->
-    <section>
-      <div>
-        <img src="" alt="My Profile Picture" />
+    <section class="body about">
+      <div class="about-wrap">
+        <div class="about-picture">
+          <img src="./assets/IMG_4486.jpg" alt="My Profile Picture" />
+        </div>
+        <main>
+          <h3>About</h3>
+          <p class="about-description">
+            I started out patching a payment integration that failed every third
+            settlement, and I have been drawn to that kind of problem ever since.
+            Most of my work is in the seams: idempotency, retries, backfills, the
+            migration nobody wants to own. I write the runbook before the launch
+            and I keep the postmortem short.
+          </p>
+          <p class="about-description one">
+            I like small teams with clear ownership, code review that argues about
+            the right things, and dashboards that somebody actually reads. Outside
+            work I mentor two backend cohorts a year and maintain a small Go
+            library for queue consumers.
+          </p>
+          <article>
+            <div>
+              <h4>Currently</h4>
+              <p>Senior engineer, Ledger & Payouts</p>
+
+              <h4 class="second-lang">Speaks</h4>
+              <p>Go, Python, TypeScript, SQL</p>
+            </div>
+
+            <div>
+              <h4>Before that</h4>
+              <p>Logistics platform, two fintechs</p>
+
+              <h4 class="second-lang">Elsewhere</h4>
+              <p>GitHub · LinkedIn</p>
+            </div>
+          </article>
+        </main>
       </div>
-      <main>
-        <h3>About</h3>
-        <p>
-          I started out patching a payment integration that failed every third
-          settlement, and I have been drawn to that kind of problem ever since.
-          Most of my work is in the seams: idempotency, retries, backfills, the
-          migration nobody wants to own. I write the runbook before the launch
-          and I keep the postmortem short.
-        </p>
-        <p>
-          I like small teams with clear ownership, code review that argues about
-          the right things, and dashboards that somebody actually reads. Outside
-          work I mentor two backend cohorts a year and maintain a small Go
-          library for queue consumers.
-        </p>
-        <article>
-          <div>
-            <h4>Currently</h4>
-            <p>Senior engineer, Ledger & Payouts</p>
-
-            <h4>Speaks</h4>
-            <p>Go, Python, TypeScript, SQL</p>
-          </div>
-
-          <div>
-            <h4>Before that</h4>
-            <p>Logistics platform, two fintechs</p>
-
-            <h4>Elsewhere</h4>
-            <p>GitHub · LinkedIn</p>
-          </div>
-        </article>
-      </main>
     </section>
 
     <!-- Services -->
-    <section>
+    <section class="body services">
       <main>
         <h1>How I can help</h1>
         <p>
@@ -202,7 +204,7 @@
     </section>
 
     <!-- Contact -->
-    <section>
+    <section class="body contact">
       <main>
         <article>
           <h2>Let’s talk</h2>
@@ -226,7 +228,7 @@
     </section>
 
     <!-- Footer -->
-    <section>
+    <section class="body footer">
       <main>
         <p>© 2026 Chikamso Chibuikem</p>
         <p>Available for senior backend roles</p>

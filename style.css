@@ -1,24 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
 
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: #f3f2f2;
+    color: #201f1d;
+    font-family: "Cormorant Garamond", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    /* max-height: 100%; */
+}
 
+.body {
+    width: 75%;
+    margin: 100px auto;
+
+}
 li {
     display: inline;
 }
 
 .header-section {
-    /* width: 100%; */
+    position: sticky;
+    top: 0;
+    border-bottom: 0.5px solid black; 
 }
 
 .header {
+    width: 75%;
+    margin: 0px auto;
+    padding: 20px 0px;
     display: flex;
     justify-content: space-between;
 }
 
 .nav {
     position: relative;
+    display: flex;
+    align-items: center;
 }
 
+.nav a {
+    padding: 0px 10px;
+    text-decoration: none;
+    color: black;
+}
 .btn-nav {
-    position: absolute;
-    bottom: 0;
-    right: 0;
+    margin: 0px 0px 0px 10px;
+    
+}
+
+.hero strong {
+    color: #b68235;
+    font-size: 20px;
+    padding: 10px 0px;
+}
+
+.hero h1 {
+    font-size: 86px;
+    line-height: 88px;
+    padding: 30px 0px;
+}
+
+.hero-wrap {
+    display: flex;
+    align-items: start;
+}
+
+.hero-description {
+    max-width: 55%;
+    padding-right: 30px;
+    line-height: 30px;
+    font-size: 22px;
+}
+
+.hero-sub-section {
+    max-width: 50%;
+    border-left: 0.5px solid black;
+    padding-left: 50px;
+    font-size: 18px;
+}
+
+.hero-sub-section span {
+    color: grey;
+    padding-right: 15px;
+}
+
+.hero-sub-section p {
+    padding-bottom: 10px;
+}
+
+.hero .btn {
+    padding-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.hero .btn button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 12px;
+
+}
+
+.hero .btn button:first-child {
+    border: 1px #b68235 solid;
+    color: #b68235;
+}
+
+.work header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid black;
+    padding-bottom: 10px;
+}
+
+.work header h3 {
+    font-size: 36px;
+    font-weight: 600;
+}
+
+.work header p {
+    font-size: 20px;
+    color: gray;
+}
+
+.work main article {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid rgb(186, 186, 186);
+    padding: 30px 0px;
+}
+
+.work main article .year {
+    width: 10%;
+    font-size: 24px;
+}
+
+.work main article .title {
+    width: 35%;
+
+}
+
+.work main article .title  h3 {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.work main article .title i {
+    color: gray;
+}
+
+.work main article .description {
+    width: 35%;
+    padding-right: 50px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.work main article .note {
+    width: 20%;
+    font-size: 18px;
+    color: #b68235;
+    text-transform: uppercase;
+}
+
+ .about .about-wrap {
+    width: 100%;
+    display: flex;
+    gap: 50px;
+    align-items: start;
+}
+
+.about .about-picture {
+    /* max-width: 50%; */
+    width: 50%;
+    padding: 5px;
+    border: 1px solid gray;
+    background-color: #f5ecd1;
+}
+
+.about .about-picture img{
+    width: 400px; 
+     height: 475px;
+}
+
+.about .about-wrap main h3 {
+    font-size: 36px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.about .about-wrap main p {
+    line-height: 30px;
+    font-size: 20px;
+    color: black;
+}
+
+.about .about-wrap  p:first-child {
+    color: red;
+}
+.about .about-wrap main .about-description {
+    padding-bottom: 30px;
+}
+
+.about .about-wrap .one {
+    border-bottom: 1px solid gray;
+}
+
+.about main article {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.about main article div {
+    width: 45%;
+}
+
+.about main article div h4{
+    font-size: 18px;
+    color: gray;
+    text-transform: uppercase;
+}
+
+.about main article div .second-lang {
+    margin-top: 20px;
 }
