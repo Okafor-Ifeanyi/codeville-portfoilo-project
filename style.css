@@ -231,3 +231,71 @@ li {
 .about main article div .second-lang {
     margin-top: 20px;
 }
+
+.services h3 {
+    font-size: 40px;
+    padding-bottom: 10px;
+    /* font-weight: 600; */
+}
+
+.services .service-description {
+    font-size: 20px;
+    line-height: 30px;
+    max-width: 55%;
+}
+
+.services .services-wrap {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.services .services-wrap article {
+    width: 32%;
+    border: 1px solid rgb(202, 202, 202);
+    padding: 30px 20px;  
+    margin-bottom: 100px;
+    border-radius: 3px;
+}
+
+.services .services-wrap article h5 {
+    font-size: 20px;
+    color: #b68235;
+    padding-bottom: 20px;
+}
+
+.services .services-wrap article h4 {
+    font-size: 24px;
+    font-weight: 500;
+    padding-bottom: 20px;
+}
+
+.services .services-wrap article p {
+    font-size: 18px;
+    max-width: 80%;
+    font-weight: 500;
+}
+
+.services .teams h5{
+    font-size: 20px;
+    color: gray;
+    padding-bottom: 20px;
+}
+
+.services .teams .teams-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.services .teams .teams-grid p {
+    padding: 30px 0;
+    font-size: 24px;
+    border: 1px solid rgb(202, 202, 202);
+    text-align: center;
+    border-right: none;
+    color: #b68235;
+}
+
+.services .teams .teams-grid b {
+    color: gray;
+}
