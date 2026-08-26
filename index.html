@@ -210,27 +210,27 @@
             Tell me what you’re building and where it hurts. I reply within a
             day, and I’ll say plainly if I’m not the right person for it.
           </p>
-          <p>Or write directly — <a href="mailto:hello@okaforifeanyi.dev">hello@okaforifeanyi.dev</a></p>
+          <p id="write">Or write directly — <a href="mailto:hello@okaforifeanyi.dev">hello@okaforifeanyi.dev</a></p>
         </article>
-        <div>
+        <form method="post" action="submit">
           <label for="name">Name</label>
           <input type="text" id="name" name="name" />
           <label for="email">Email</label>
           <input type="email" id="email" name="email" />
           <label for="message">What’s the work?</label>
-          <textarea type="text" id="message" name="message"></textarea>
+          <textarea type="text" id="message" name="message" rows="6"></textarea>
 
           <button>Send message</button>
-        </div>
+        </form>
       </main>
     </section>
 
     <!-- Footer -->
-    <section class="body footer">
-      <main>
+    <section class="footer">
+      <footer>
         <p>© 2026 Chikamso Chibuikem</p>
-        <p>Available for senior backend roles</p>
-      </main>
+        <p class="foot-term">Available for senior  backend roles</p>
+      </footer>
     </section>
   </body>
 </html>

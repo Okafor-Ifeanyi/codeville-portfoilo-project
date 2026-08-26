@@ -299,3 +299,81 @@ li {
 .services .teams .teams-grid b {
     color: gray;
 }
+
+.contact main {
+    display: flex;
+    gap: 50px;
+}
+
+.contact main article {
+    max-width: 50%;
+}
+
+.contact main article h2 {
+    font-size: 40px;
+    padding-bottom: 10px;
+}
+
+.contact main article p {
+    font-size: 22px;
+    padding-bottom: 10px;
+}
+
+#write {
+    color: gray;
+}
+
+#write a {
+    color: #b68235;
+}
+
+.contact main form {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+.contact main form input {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid rgb(202, 202, 202);
+    border-radius: 3px;
+}
+
+.contact main form label {
+    text-transform: uppercase;
+    color: gray;
+    padding-bottom: 10px;
+}
+
+.contact main form textarea {
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid rgb(202, 202, 202);
+    border-radius: 3px;
+}
+
+.contact main form button {
+    width: 30%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #b68235;
+    color: #b68235;
+    border-radius: 3px;
+}
+
+footer {
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid rgb(202, 202, 202);
+    padding-top: 30px;
+    padding-bottom: 50px;
+    color: rgb(202, 202, 202);
+}
+
+.footer .foot-term {
+    text-transform: uppercase;
+}
