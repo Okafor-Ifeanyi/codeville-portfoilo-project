@@ -46,6 +46,21 @@ li {
     text-decoration: none;
     color: black;
 }
+
+nav button {
+    padding: 8px;
+    border: 1px solid rgb(202, 202, 202);
+    border-radius: 5px;
+}
+
+/* Hover state */
+.nav a:hover {
+    color: #b68235;
+}
+
+nav button:hover {
+    background-color: rgb(222, 217, 217);
+}
 .btn-nav {
     margin: 0px 0px 0px 10px;
     
@@ -101,12 +116,19 @@ li {
     padding: 10px 20px;
     border-radius: 5px;
     font-size: 12px;
-
+    border: 1px solid gray; 
 }
 
 .hero .btn button:first-child {
     border: 1px #b68235 solid;
     color: #b68235;
+}
+
+.hero .btn button:first-child:hover {
+    background-color: #ece6dc;
+}
+.hero .btn button:last-child:hover {
+    background-color: rgb(222, 217, 217);
 }
 
 .work header {
@@ -360,6 +382,10 @@ li {
     border: 1px solid #b68235;
     color: #b68235;
     border-radius: 3px;
+}     
+
+.contact main form button:hover {
+    background-color: #ece6dc;
 }
 
 footer {
