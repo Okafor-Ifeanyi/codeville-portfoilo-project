@@ -190,24 +190,52 @@ nav button:hover {
     text-transform: uppercase;
 }
 
- .about .about-wrap {
+.about .about-wrap {
     width: 100%;
     display: flex;
     gap: 50px;
     align-items: start;
 }
 
+/* Frame hugs the photo: a fixed share of the row (never wider than the
+   photo needs), so no empty cream band appears beside it on wide screens. */
 .about .about-picture {
-    /* max-width: 50%; */
-    width: 50%;
+    flex: 0 0 40%;
+    max-width: 440px;
     padding: 5px;
     border: 1px solid gray;
     background-color: #f5ecd1;
 }
 
-.about .about-picture img{
-    width: 400px; 
-     height: 475px;
+/* Photo scales with its frame instead of a fixed 400x475 box */
+.about .about-picture img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center top;
+}
+
+/* Text column takes the remaining space and is allowed to shrink */
+.about .about-wrap main {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Narrow screens: stack the photo above the text */
+@media (max-width: 800px) {
+    .about .about-wrap {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .about .about-picture {
+        flex: none;
+        width: 100%;
+        max-width: 420px;
+        align-self: center;
+    }
 }
 
 .about .about-wrap main h3 {
